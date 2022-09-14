@@ -1,6 +1,6 @@
 # Project
 Цель проекта - написать Telegram бота, показывающего расписание ИТИС по запросу
 ## Стек
-Язык python 3.10  
+Язык [python](https://github.com/strongnoy/Faridonov_11_210_project/wiki/Python) 3.10  
 Использование библиотеки telebot
 
